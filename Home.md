@@ -3,15 +3,34 @@ Welcome to the Kodi-script.video.randomtrailers wiki!
 Mission: To resurrect the orphaned and non-functioning Kodi random trailers screensaver and script.
 
 ## Status:
-Very pre-alpha. Have functioning reasonably well running with Kodi 18 using Python 2.7 with _future_ compatibility with Python 3.7. 
+Largely rewritten. Very pre-alpha. Have functioning reasonably well running with Kodi 18 using Python 2.7 with _future_ compatibility with Python 3.7. 
 
 ## Major accomplishments:
 * Functioning
-* Much refactoring, much more to be done
+* Much refactoring, more to be done, but can see light at end of tunnel
 * Made multi-threaded to speed up discovery, improve randomness and eliminate wait to download information before each play of remote content
 * Bullet-proofing to handle exceptions and shutdown properly
 * Adding debug/trace enhancements
 * Bringing up to current Kodi standards
+
+
+## Among the features:
+* Designed to be Python 2/3 friendly, but I have yet to test in a Python 3 environment
+* Gets trailers from the library, TMDB,Apple and local trailers folder.
+* Falls back to TMDB for missing trailers from local database
+* Falls back to TMDB for missing movie details from Apple
+* Supports a local cache for trailers and information downloaded from TMDB
+* Supports Normalization of audio, mostly to help ghastly recordings originating from youtube
+* Adds much more Genre filtering capabilities for local, TMDB and Apple
+* Adds year range and other filtering
+* Has maximum time limit for trailer, to address very long clips or full movies masquerading as trailers
+* Runs as a screensaver as well as a plugin
+* Back-end is a separate long-running service, reducing startup time and high startup cost
+
+##Other features, which I am experimenting with, but which may not make the final product include:
+* User ability to add current trailer to a  "playlist" mostly to flag movies that they would like to watch, or note for any reason
+* Some statistics
+* Reports of movies without trailers, actor and  genre lists
 
 ## Roadmap:
 ### First Release:
@@ -26,19 +45,20 @@ Very pre-alpha. Have functioning reasonably well running with Kodi 18 using Pyth
 
 ### Future Plans:
 * Fully support all languages  
-* Add more filtering abilities to trailers:   
-    1.  Date ranges, tags  
+* Add more filtering abilities to trailers:
     1.  Watched, unWatched, or don't care  
     1.  Based on frequency of tags/genres/years in library that are: watched, unwatched, don't care.   
     1.  Based on the top n actors in movies from the library that are watched, unwatched, don't care.   
-    1. Ability to apply the new filters to remote sources (i.e. search TMDB for movies meeting filter criteria and play random selection)  
-    1. Improve randomness of trailers from TMDB and iTunes: (popular, upcomming, etc.)  
     1. Investigate if a common code filter exists in Kodi to make filtering more powerful.  
     1. Save and select filters  
-* Ability to tag trailers (perhaps use numeric keys to store playing movie information into playlists)
-* Ability to create reports (assuming Kodi allows this) showing whether a movie has a trailer, if it is local or remote and if it somehow looks odd
-* See if there is a way to use Dynamic Range Compression on audio in order to moderate the large swings in audio found in trailers.
 * Define API to for Trailer discovery module for other apps, including remote apps enjoyment.
 * More tests
 * Bring up to full Python 3.7, whenever Kodi has migrated.
+    1. Restore support for RottonTomatoes
+    1. Add support for other trailer sites
+    1. The ability to have trailers play in some theme:
+        a. Movies similar to recently played movies (actor/genre/age)
+        a. Play trailers in clusters of similar movies (genres, actors, etc.)
+        a. This require lots of experimentation
+    1. Select trailers from a playlist
 
