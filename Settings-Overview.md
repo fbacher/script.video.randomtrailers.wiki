@@ -1,0 +1,1 @@
+Settings are divided up into multiple sections:
