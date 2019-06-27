@@ -5,3 +5,5 @@ Settings are divided up into multiple sections:
 [Genre Settings](https://github.com/fbacher/Kodi-script.video.randomtrailers/wiki/Genre-Settings)
 
 [Folder Settings](https://github.com/fbacher/Kodi-script.video.randomtrailers/wiki/Settings--Folder)
+
+[Library Settings](https://github.com/fbacher/Kodi-script.video.randomtrailers/wiki/Settings-Library)
