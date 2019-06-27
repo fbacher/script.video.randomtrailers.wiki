@@ -7,3 +7,5 @@ Settings are divided up into multiple sections:
 [Folder Settings](https://github.com/fbacher/Kodi-script.video.randomtrailers/wiki/Settings--Folder)
 
 [Library Settings](https://github.com/fbacher/Kodi-script.video.randomtrailers/wiki/Settings-Library)
+
+[Remote Trailers Settings](https://github.com/fbacher/Kodi-script.video.randomtrailers/wiki/Settings--Remote-Trailers)
