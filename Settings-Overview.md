@@ -4,8 +4,6 @@ Settings are divided up into multiple sections:
 
 [Genre Settings](https://github.com/fbacher/Kodi-script.video.randomtrailers/wiki/Genre-Settings)
 
-[Folder Settings](https://github.com/fbacher/Kodi-script.video.randomtrailers/wiki/Settings--Folder)
-
 [Library Settings](https://github.com/fbacher/Kodi-script.video.randomtrailers/wiki/Settings-Library)
 
 [Remote Trailers Settings](https://github.com/fbacher/Kodi-script.video.randomtrailers/wiki/Settings--Remote-Trailers)
@@ -13,3 +11,6 @@ Settings are divided up into multiple sections:
 [The MovieDB Settings](https://github.com/fbacher/Kodi-script.video.randomtrailers/wiki/Settings--The-Moviedb.org)
 
 [Apple iTunes Settings](https://github.com/fbacher/Kodi-script.video.randomtrailers/wiki/Settings--Apple-iTunes)
+
+
+[Folder Settings](https://github.com/fbacher/Kodi-script.video.randomtrailers/wiki/Settings--Folder)
