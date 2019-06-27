@@ -12,5 +12,6 @@ Settings are divided up into multiple sections:
 
 [Apple iTunes Settings](https://github.com/fbacher/Kodi-script.video.randomtrailers/wiki/Settings--Apple-iTunes)
 
-
 [Folder Settings](https://github.com/fbacher/Kodi-script.video.randomtrailers/wiki/Settings--Folder)
+
+[Cache Settings](https://github.com/fbacher/Kodi-script.video.randomtrailers/wiki/Settings--Cache)
