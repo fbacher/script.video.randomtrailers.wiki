@@ -15,3 +15,5 @@ Settings are divided up into multiple sections:
 [Folder Settings](https://github.com/fbacher/Kodi-script.video.randomtrailers/wiki/Settings--Folder)
 
 [Cache Settings](https://github.com/fbacher/Kodi-script.video.randomtrailers/wiki/Settings--Cache)
+
+[Advanced Settings](https://github.com/fbacher/Kodi-script.video.randomtrailers/wiki/Settings--Advanced)
