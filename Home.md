@@ -3,7 +3,7 @@ Welcome to the Kodi-script.video.randomtrailers wiki!
 Mission: To resurrect the orphaned and non-functioning Kodi random trailers screensaver and script.
 
 ## Status:
-Largely rewritten. Very pre-alpha. Have functioning reasonably well running with Kodi 18 using Python 2.7 with _future_ compatibility with Python 3.7. 
+A near complete rewrite. A lot more function, but a lot bigger. pre-alpha. Have functioning reasonably well running with Kodi 18 using Python 2.7 with _future_ compatibility with Python 3.7. 
 
 ## Major accomplishments:
 * Functioning
@@ -16,14 +16,14 @@ Largely rewritten. Very pre-alpha. Have functioning reasonably well running with
 
 ## Among the features:
 * Designed to be Python 2/3 friendly, but I have yet to test in a Python 3 environment
-* Gets trailers from the library, TMDB,Apple and local trailers folder.
+* Gets trailers from the library, TMDB, Apple and local trailers folder.
 * Falls back to TMDB for missing trailers from local database
 * Falls back to TMDB for missing movie details from Apple
 * Supports a local cache for trailers and information downloaded from TMDB
-* Supports Normalization of audio, mostly to help ghastly recordings originating from youtube
+* Supports Normalization of audio, mostly to help ghastly trailers/clips originating from youtube
 * Adds much more Genre filtering capabilities for local, TMDB and Apple
 * Adds year range and other filtering
-* Has maximum time limit for trailer, to address very long clips or full movies masquerading as trailers
+* Can configure various cache attributes: max size, max number of files, max % of disk, delete old files.
 * Runs as a screensaver as well as a plugin
 * Back-end is a separate long-running service, reducing startup time and high startup cost
 
@@ -39,9 +39,9 @@ Largely rewritten. Very pre-alpha. Have functioning reasonably well running with
 * Able to handle non-English input (movie titles, description, etc.). 
 * Tests written and running (load up Japanese movies from the different supported sources and verify no issues)
 * Split into 3 addons:
-    1. Trailer discovery module that will perform the hard work of finding and caching the trailers  
-    1. script.video.randomtrailers that will provide a Program that end-users can manually run. Will likely have additional features over the screensaver 
-    1. screeensaver addon that can be configured to run when idle.  
+    1. script.service.randomtrailers.backend Trailer discovery module that will perform the hard work of finding and caching the trailers. This is along running plugin that will run the life of a Kodi session.
+    1. script.video.randomtrailers is the user facing app. It is used for both screensaver and manual launch. 
+    1. A screensaver service is provided as part of script.video.randomtrailers. This thin piece of code gets launched by Kodi's screensaver function. It then starts up script.video.randomtrailers. 
 
 ### Future Plans:
 * Fully support all languages  
