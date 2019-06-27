@@ -1,0 +1,1 @@
+![Applie iTunes Settings (1 of 1)](https://github.com/fbacher/Kodi-script.video.randomtrailers/blob/master/screenshots/Settings%20iTunes.png)
