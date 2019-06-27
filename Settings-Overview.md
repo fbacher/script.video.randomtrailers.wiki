@@ -1,6 +1,7 @@
 Settings are divided up into multiple sections:
 
-
+**abc**
+![**Common Settings**](https://github.com/fbacher/Kodi-script.video.randomtrailers/wiki/Common-Settings)
 
 Genres
 
