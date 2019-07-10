@@ -14,3 +14,7 @@
 * Need quick help
 ## Bugs
 * Code that decides that user requested to play a movie via JSON/RPC does not work for remote (ex. youtube) videos. This is due to Youtube not passing movie metadata (fake genre info) through to final playing video
+## Genre
+* English/US centric.
+* Need ability to import definition of genres
+* Allow user modification of genres
