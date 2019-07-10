@@ -1,9 +1,9 @@
 ## Navigation
 **SHOW_INFO** Toggle Display custom InfoDialog
 
-**ACTION_STOP | ACTION_MOVE_RIGHT** Skip to next trailer
+**ACTION_STOP | ACTION_MOVE_RIGHT** Skip forward
 
-**ACTION_MOVE_LEFT** Play previous trailer
+**ACTION_MOVE_LEFT** Skip backward
 
 **ACTION_PREVIOUS_MENU | ACTION_NAV_BACK | ACTION_BUILT_IN_FUNCTION** Exit Random Trailers
 
