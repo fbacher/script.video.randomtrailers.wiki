@@ -3,7 +3,7 @@ Welcome to the Kodi-script.video.randomtrailers wiki!
 Mission: To resurrect the orphaned and non-functioning Kodi random trailers screensaver and script.
 
 ## Status:
-A near complete rewrite. A lot more function, but a lot bigger. pre-alpha. Have functioning reasonably well running with Kodi 18 using Python 2.7 with _future_ compatibility with Python 3.7. 
+A near complete rewrite. A lot more function, but a lot bigger. pre-alpha. Fully functional, but limited testing with Kodi 18 using Python 2.7. Includes _future_ compatibility with Python 3.7. Awaiting Kodi 19 with Python 3 to test.
 
 ## Major accomplishments:
 * Functioning
@@ -15,10 +15,11 @@ A near complete rewrite. A lot more function, but a lot bigger. pre-alpha. Have 
 
 
 ## Among the features:
-* Designed to be Python 2/3 friendly, but I have yet to test in a Python 3 environment
-* Gets trailers from the library, TMDB, Apple and local trailers folder.
+* Designed to be Python 2/3 friendly, but awaiting Python 3 environment
+* Gets trailers from the library, TMDB, Apple and local trailers folder
 * Falls back to TMDB for missing trailers from local database
 * Falls back to TMDB for missing movie details from Apple
+* Can determine TMDB_ID from local database, from IMDB_ID in database or from title/date lookup
 * Supports a local cache for trailers and information downloaded from TMDB
 * Supports Normalization of audio, mostly to help ghastly trailers/clips originating from youtube
 * Adds much more Genre filtering capabilities for local, TMDB and Apple
