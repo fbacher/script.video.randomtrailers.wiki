@@ -16,7 +16,7 @@ As movies are played, detailed information is downloaded as necessary along with
 
 ## Created Files
 * Cached files 
-* "playlist" files (experimental). Written by both script.service.randomtrailers.backend and script.video.randomtrailers, they are stored in script.video.randomtrailers userdata.
+* There are 10 smart-playlists that the user can save the movie for the currently running trailer by pressing a numeric key (0-9). They are stored in userdata/playlists/video
 ## Deleted Files
 * See cache garbage collection
 
