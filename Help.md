@@ -14,4 +14,4 @@
 **REMOTE_0 .. REMOTE_9** Record playing movie info to smart playlist: "special://profile/userdata/playlists/video/<playist_n>
    SHOW_INFO -> Toggle Display custom InfoDialog
 
-**ACTION_QUEUE_ITEM -> Add movie to Couch Potato (if installed)
+**ACTION_QUEUE_ITEM**  Add movie to Couch Potato (if installed)
