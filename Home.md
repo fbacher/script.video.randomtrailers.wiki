@@ -3,17 +3,16 @@ Welcome to the Kodi-script.video.randomtrailers wiki!
 Mission: To resurrect the orphaned and non-functioning Kodi random trailers screensaver and script.
 
 ## Status:
-A near complete rewrite. A lot more function, but a lot bigger. pre-alpha. Fully functional, but limited testing with Kodi 19 using Python 3.6.
+A near complete rewrite. A lot more function, but a lot bigger. Alpha. Fully functional, but limited testing with Kodi 19 using the Python shipped with Kodi (3.8).
 
 ## Major accomplishments:
 * Feature complete
-* Made multi-threaded to speed up discovery, improve randomness and eliminate wait to download information before each play of remote content
+* Multi-threaded to speed up discovery, improve randomness and eliminate wait to download information before each play of remote content
 * Adding debug/trace enhancements
 * Bringing up to current Kodi standards
 
 
 ## Among the features:
-* Written for Python 3.6
 * Gets trailers from the library, TMDB, Apple, TFH and local trailers folder
 * Falls back to TMDB for missing trailers from local database
 * Falls back to TMDB for missing movie details
