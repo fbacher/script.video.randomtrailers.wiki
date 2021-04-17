@@ -22,4 +22,4 @@ Settings are divided up into multiple sections:
 
 [Advanced Settings](https://github.com/fbacher/Kodi-script.video.randomtrailers/wiki/Settings--Advanced) Advanced and miscellaneous settings 
 
-[Experimental] Debugging
+[Experimental](https://github.com/fbacher/Kodi-script.video.randomtrailers/wiki/Settings--Advanced) Debugging
