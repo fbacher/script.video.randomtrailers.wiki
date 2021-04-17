@@ -12,11 +12,11 @@ Settings are divided up into multiple sections:
 
 [The MovieDB Settings](https://github.com/fbacher/Kodi-script.video.randomtrailers/wiki/Settings--The-Moviedb.org) Settings for trailers and metadata downloaded from TMDb
 
-[TFH] (https://github.com/fbacher/Kodi-script.video.randomtrailers/wiki/Settings-TFH)  Settings for trailers downloaded from Trailers From Hell
+[TFH](https://github.com/fbacher/Kodi-script.video.randomtrailers/wiki/Settings-TFH)  Settings for trailers downloaded from Trailers From Hell
 
 [Folder Settings](https://github.com/fbacher/Kodi-script.video.randomtrailers/wiki/Settings--Folder) Setting including videos from a local folder as trailers
 
-[Playlists] Allows naming of playlists where references to the playing trailer is saved by pressing number keys 
+[Playlists](https://github.com/fbacher/Kodi-script.video.randomtrailers/wiki/Settings-Playlists) Allows naming of playlists where references to the playing trailer is saved by pressing number keys 
 
 [Cache Settings](https://github.com/fbacher/Kodi-script.video.randomtrailers/wiki/Settings--Cache) Settings for caching of remote trailers, normalized trailers and remote metadata
 
