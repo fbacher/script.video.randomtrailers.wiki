@@ -3,6 +3,28 @@ RELEASE NOTES
  For the latest information see:
   https://github.com/fbacher/Kodi-script.video.randomtrailers/wiki/Release-Notes
 
+Installation: 
+
+You will first need to install a dependent plugin which is not yet published. The zip is available at:
+https://github.com/fbacher/script.module.kodi65/releases/tag/1.2.1%2Bmatrix.4
+
+The install zip can be found at:
+https://github.com/fbacher/Kodi-script.video.randomtrailers/releases/tag/2.0.5-alpha2
+
+04/17/2021 2.0.5-alpha2
+Bug fixes. Focus on caching issues.
+
+TFH downloading greatly improved. Reduced time and need to download index. 
+
+TMDb will always check locally cached information before querying TMDb. Before a change to settings would ignore cached information. Also, improvements to TMDb cache cleanup: purging of unused information.
+
+(Internal: pydevd debugging re-enabled, but requires Kodi patch)
+
+Resolved Youtube throttling issues. 
+
+Communication errors are caught and not interpreted as failures in the data itself. Requests retried later.
+
+
 02/09/2021 2.0.4-alpha1
 Major Release, complete rewrite.
 
@@ -79,16 +101,7 @@ filtered out by your settings.
 
 INSTALLATION INSTRUCTIONS
 
-Install images can be found at xxx
-This plugin depends upon other plugins which have not yet been updated in the
-repository. They are included in the location specified above.
-The installation order is:
 
-script.module.dateutil  from https://kodi.wiki/view/Add-on:Dateutil
-script.module.youtube.dl from https://kodi.wiki/view/Add-on:Youtube-dl
-script.module.kodi65     from https://kodi.wiki/view/Add-on:Kodi65_Library but
-                         latest at https://github.com/scott967/script.module.kodi65
-script.video.randomtrailers
 
 WINDOWS INSTALLATION
 If you use one or both "Normalize Volume *" settings, then you will
