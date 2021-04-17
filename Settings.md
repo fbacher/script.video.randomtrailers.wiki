@@ -2,9 +2,9 @@ To configure settings, go to: main page: System Settings -> Add-ons -> My add-on
 
 Settings are divided up into multiple sections:
 
-[Common Settings](https://github.com/fbacher/Kodi-script.video.randomtrailers/wiki/Common-Settings) For settings common to all trailer sources.
+[Common Settings](https://github.com/fbacher/Kodi-script.video.randomtrailers/wiki/Settings-Common) For settings common to all trailer sources.
 
-[Genre Settings](https://github.com/fbacher/Kodi-script.video.randomtrailers/wiki/Genre-Settings) For filtering according to genre
+[Genre Settings](https://github.com/fbacher/Kodi-script.video.randomtrailers/wiki/Settings-Genre) For filtering according to genre
 
 [Library Settings](https://github.com/fbacher/Kodi-script.video.randomtrailers/wiki/Settings-Library) Settings specifically for local movies Remote Trailers
 
