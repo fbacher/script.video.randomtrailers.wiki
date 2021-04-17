@@ -11,6 +11,38 @@ https://github.com/fbacher/script.module.kodi65/releases/tag/1.2.1%2Bmatrix.4
 The install zip can be found at:
 https://github.com/fbacher/Kodi-script.video.randomtrailers/releases/tag/2.0.5-alpha2
 
+WINDOWS INSTALLATION
+If you use one or both "Normalize Volume *" settings, then you will
+ need to download and install ffmpeg.
+ In Random Trailers settings, under the "Common" tab, enter the path
+ to ffmpeg in the "Path to ffmpeg command" field.
+
+REPORTING BUGS
+See https://kodi.wiki/view/HOW-TO:Submit_a_bug_report
+
+Enable kodi debugging. You can either do this through kodi settings (see Kodi web
+pages for this). Or create <kodi_isntall_dir>/userdata/advancedsettings.xml with
+the following:
+
+<advancedsettings>
+    <loglevel>1</loglevel>
+    <debug>
+         <extralogging>false</extralogging>
+    </debug>
+</advancedsettings>
+
+Next, configure Random Trailers plugin settings. Select "Experimental" tab,
+then select "Enable Debug", Choose "Logging Level" of "EXTRA VERBOSE DEBUG",
+also enable other radio buttons.
+
+Restart Kodi, reproduce problem.
+Paste the entire kodi.log,
+ <kodi_install_dir>/userdata/addon_data/script.video.randomtrailers/settings.xml
+ and a description of the problem to: https://paste.kodi.tv/.
+ Report the problem and the id returned by paste.kodi.tv on the Kodi forum for
+ randomtrailers:
+ https://forum.kodi.tv/showthread.php?tid=346536&highlight=randomtrailers
+
 04/17/2021 2.0.5-alpha2
 Bug fixes. Focus on caching issues.
 
@@ -43,7 +75,7 @@ See issues on https://github.com/fbacher/Kodi-script.video.randomtrailers
 
 TFH index discovery
 The current implementation requires that the entire TFH index be downloaded
-in a single session, which can take hours. Once created it will not be
+in a single session, which can take hours (fixed in Alpha-2). Once created it will not be
 rebuilt for about 60 days (controlled by a setting).
 Before release, this will be changed to do incremental downloads.
 
@@ -72,7 +104,7 @@ without destroying cache.
 * Random Trailers can NOT be debugged with pydevd at this time. A Kodi change
   broke this and a partial fix does not completely cure. Needs investigation.
 
-YouTube issues:
+YouTube issues (Resolved in Alpha2):
 If you experience trailer downloading issues, you may need to go to your browser
 and try to play any youtube video. It might prompt you to prove that you are
 a human. This can occur when too much is downloaded too fast. This is most
@@ -80,7 +112,7 @@ likely to occur if you restart Kodi multiple times while it is initially
 building the TFH index (described above). Random Trailers has pauses between
 downloads to avoid this problem, but sometimes this is insufficient.
 
-TMDb issues:
+TMDb issues (May be resolved by recent TMDb change to not limit requests):
 If you have trouble downloading TMDb information it may be do to too many
 users of this plugin downloading at the same time. This can be avoided by
 getting your own TMDb API key. See
@@ -99,39 +131,4 @@ content being played.
 TFH trailers do sometimes contain nudity, etc. Some of these may not be
 filtered out by your settings.
 
-INSTALLATION INSTRUCTIONS
-
-
-
-WINDOWS INSTALLATION
-If you use one or both "Normalize Volume *" settings, then you will
- need to download and install ffmpeg.
- In Random Trailers settings, under the "Common" tab, enter the path
- to ffmpeg in the "Path to ffmpeg command" field.
-
-REPORTING BUGS
-See https://kodi.wiki/view/HOW-TO:Submit_a_bug_report
-
-Enable kodi debugging. You can either do this through kodi settings (see Kodi web
-pages for this). Or create <kodi_isntall_dir>/userdata/advancedsettings.xml with
-the following:
-
-<advancedsettings>
-    <loglevel>1</loglevel>
-    <debug>
-         <extralogging>false</extralogging>
-    </debug>
-</advancedsettings>
-
-Next, configure Random Trailers plugin settings. Select "Experimental" tab,
-then select "Enable Debug", Choose "Logging Level" of "EXTRA VERBOSE DEBUG",
-also enable other radio buttons.
-
-Restart Kodi, reproduce problem.
-Paste the entire kodi.log,
- <kodi_install_dir>/userdata/addon_data/script.video.randomtrailers/settings.xml
- and a description of the problem to: https://paste.kodi.tv/.
- Report the problem and the id returned by paste.kodi.tv on the Kodi forum for
- randomtrailers:
- https://forum.kodi.tv/showthread.php?tid=346536&highlight=randomtrailers
 
