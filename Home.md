@@ -3,7 +3,7 @@ Welcome to the Kodi-script.video.randomtrailers wiki!
 Mission: To resurrect the orphaned and non-functioning Kodi random trailers screensaver and script.
 
 ## Status:
-A near complete rewrite. A lot more function, but a lot bigger. Alpha. Fully functional, but limited testing with Kodi 19 using the Python shipped with Kodi (3.8).
+Complete rewrite. A lot more function, but bigger. Alpha. Fully functional, but limited testing with Kodi 19 using Python 3.8.
 
 ## Major accomplishments:
 * Feature complete
@@ -11,13 +11,13 @@ A near complete rewrite. A lot more function, but a lot bigger. Alpha. Fully fun
 
 
 ## Among the features:
-* Gets trailers from the library, TMDB, Apple, TFH and local trailers folder
-* Falls back to TMDB for missing trailers from local database
-* Falls back to TMDB for missing local and TFH movie details
-* Can determine TMDB_ID from local database, from IMDB_ID in database, from title/date lookup or guess from title/runtime or just title
+* Gets trailers from the library, TMDb, TFH and local trailers folder
+* Falls back to TMDb for missing trailers from local database
+* Falls back to TMDb for missing local and TFH movie details
+* Can determine TMDb ID from local database, from IMDB_ID in database, from title/date lookup or guess from title/runtime or just title
 * Supports a local cache for trailers and information downloaded from remote sites
 * Supports Normalization of audio, mostly to help ghastly trailers/clips originating from youtube
-* Genre, Certification, year and other filtering capabilities for local, TMDB and TFH
+* Filter by Genre, Certification, year, rating, popularity, etc. for local, TMDb and TFH
 * Can configure various cache attributes: max size, max number of files, max % of disk, delete old files.
 * Plugin runs stand alone or as a screensaver
 * Back-end is a separate long-running service, reducing startup time and high startup cost
@@ -41,7 +41,7 @@ A near complete rewrite. A lot more function, but a lot bigger. Alpha. Fully fun
 * Investigate feasibility of iTunes trailer support (mostly a licensing issue)
 * Add support for other trailer sites
 * Consider more filtering abilities to trailers:
-    1. Add ability to temporarily altering filter without purging previously discovered metadata
+    1. Add ability to temporarily alter filter without purging previously discovered metadata
     1. Watched, unWatched, or don't care  
     1. Based on frequency of tags/genres/years in library that are: watched, unwatched, don't care.   
     1. Based on the top n actors in movies from the library that are watched, unwatched, don't care.   
