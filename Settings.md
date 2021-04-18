@@ -1,3 +1,5 @@
+[To configure as a screensaver](https://github.com/fbacher/Kodi-script.video.randomtrailers/wiki/Installation)
+
 To configure settings, go to: main page: System Settings -> Add-ons -> My add-ons -> Video add-ons -> Random Trailers -> Configure.
 
 Settings are divided up into multiple sections:
