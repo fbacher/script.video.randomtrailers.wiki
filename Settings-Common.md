@@ -1,4 +1,4 @@
-![Screensaver & Ratings Filters](https://github.com/fbacher/Kodi-script.video.randomtrailers/blob/master/resources/screenshots/Settings%20Cache%201.png)
+![Screensaver & Ratings Filters](https://github.com/fbacher/Kodi-script.video.randomtrailers/blob/master/resources/screenshots/Settings%20Common%201.png)
 
 * When Started as Screensaver, switch to Fullscreen Mode
 ### Ratings Filters
