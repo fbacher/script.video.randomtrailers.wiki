@@ -9,7 +9,7 @@ You will first need to install a dependent plugin which is not yet published. Th
 https://github.com/fbacher/script.module.kodi65/releases/tag/1.2.1%2Bmatrix.4
 
 The install zip can be found at:
-https://github.com/fbacher/Kodi-script.video.randomtrailers/releases/tag/2.0.5-alpha2
+https://github.com/fbacher/Kodi-script.video.randomtrailers/releases/tag/2.0.6-beta1
 
 WINDOWS INSTALLATION
 If you use one or both "Normalize Volume *" settings, then you will
@@ -42,6 +42,43 @@ Paste the entire kodi.log,
  Report the problem and the id returned by paste.kodi.tv on the Kodi forum for
  randomtrailers:
  https://forum.kodi.tv/showthread.php?tid=346536&highlight=randomtrailers
+
+07/01/2021 2.0.6-Beta1
+Focus on performance, startup time, memory use and caching issues.
+Major refactoring of movie data. Structure was a simple dict but this was getting increasingly sloppy with duplicative code and confusing since each trailer source (library, TFH, TMDb, etc.)
+required 'tweaks'. What finally forced the change was performance and caching issues.
+To reduce startup time, needed to change TFH & TMDb discovery to only discover minimal
+info needed to identify the movie/trailer that needed further discovery. Refactored to
+about 10 Classes wrapping around a dict with getters/setters. While a big change, it
+was fairly straight-forward. The result is much cleaner code. 
+
+After the above refactor:
+- Library startup only gets the necessary information required before placing in 
+ the (2nd phase) 'discovery queue'. Only when about to play the trailer is the final 
+ information discovered. After playing the trailer this extra info is tossed and
+ rediscovered only when needed again. Initial discovery time cut from 20 seconds
+ to 5. Memory footprint reduced as well (difficult to quantify with available tools).
+- Similarly, initial TMDb discovery gets not much more than the title, TMDb id
+  and several other 'free' properties before being sent to the (2nd phase) discovery
+  queue. This avoids a ton of information irrelevant before 2nd phase discovery
+  from being discovered from remote TMDb servers, or loaded from local cache
+  upfront with hacks added to keep cpu from being pegged.
+- Similar story for TFH.
+
+Caching issues:
+Several cache files were very large and were being read/written to frequently causing
+Kodi to use 100% cpu for minutes at a time, particularly during startup. Changes were:
+  1- Eliminate unneeded fields from cache files. Was storing raw data from TMDb/TFH.
+     Now storing digested info. A side benefit is that the data is in format directly
+     usable by the plugin instead of converting it in multiple places, based on format.
+  2- Change cache to not read/write so often. 
+  3- Change TFH code to use TMDb cache for TMDb data instead of using separate,
+     duplicate structure. Eliminated duplicate code as well as space/time needed
+     for duplicate data.
+
+Front-end changes:
+Fixed problems with playing next and previous trailers using actions (keyboard or
+remote).
 
 04/17/2021 2.0.5-alpha2
 Bug fixes. Focus on caching issues.
