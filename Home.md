@@ -3,7 +3,7 @@ Welcome to the Kodi-script.video.randomtrailers wiki!
 Mission: To resurrect the orphaned and non-functioning Kodi random trailers screensaver and script.
 
 ## Status:
-Complete rewrite. A lot more function, but bigger. Alpha. Fully functional, but limited testing with Kodi 19 using Python 3.8.
+Complete rewrite. A lot more function, but bigger. Beta. Fully functional, but limited testing with Kodi 19 using Python 3.8 & 3.9.
 
 ## Major accomplishments:
 * Feature complete
@@ -14,6 +14,10 @@ Complete rewrite. A lot more function, but bigger. Alpha. Fully functional, but 
 * Gets trailers from the library, TMDb, TFH and local trailers folder
 * Falls back to TMDb for missing trailers from local database
 * Falls back to TMDb for missing local and TFH movie details
+* One addon, with three extension points:
+    1. A trailer discovery module that performs the hard work of finding and caching the trailers. Runs as a daemon.
+    1. A Frontend is the user facing app. It is used for both screensaver and manual launch. 
+    1. A screensaver service. This thin piece of code gets launched by Kodi's screensaver function. It then starts up the frontend.
 * Can determine TMDb ID from local database, from IMDB_ID in database, from title/date lookup or guess from title/runtime or just title
 * Supports a local cache for trailers and information downloaded from remote sites
 * Supports Normalization of audio, mostly to help ghastly trailers/clips originating from youtube
@@ -32,10 +36,6 @@ Complete rewrite. A lot more function, but bigger. Alpha. Fully functional, but 
 ## Roadmap:
 ### First Release:
 * Some tests written and running (load up Japanese movies from the different supported sources and verify no issues)
-* One addon, with three extension points:
-    1. A trailer discovery module that performs the hard work of finding and caching the trailers. Runs the life of a Kodi session.
-    1. A Frontend is the user facing app. It is used for both screensaver and manual launch. 
-    1. A screensaver service. This thin piece of code gets launched by Kodi's screensaver function. It then starts up the frontend.
 
 ### Future Plans:
 * Investigate feasibility of iTunes trailer support (mostly a licensing issue)
