@@ -6,7 +6,7 @@ The install zip can be found at: https://github.com/fbacher/Kodi-script.video.ra
 
 WINDOWS INSTALLATION If you use one or both "Normalize Volume *" settings, then you will need to download and install ffmpeg. In Random Trailers settings, under the "Common" tab, enter the path to ffmpeg in the "Path to ffmpeg command" field.
 
-## In order to run as a screensaver
+## To run as a screensaver
 
 If you wish Random Trailers to be launched when Kodi is idle:
 In Kodi, navigate to System -> Settings -> Interface -> Screensaver. 
