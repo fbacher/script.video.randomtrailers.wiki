@@ -13,7 +13,7 @@ TMDb only supports the current certification designations, while IMDB more or le
 ##Defining Certifications for a Country
 Random Trailers defines certifications in xml files located in resources/certifications. Each file is <country_code>.xml. Definitions for "us" and "gb" exist and serve as examples for defining more. 
 
-##Notes
+## Notes
 Internally, Random Trailers translates all certifications to "appropriate age". This allows filtering across different certification systems (countries). This is imperfect, but reasonable.
 
 There are mistakes in the databases, such as TMDb. This means that an age-inappropriate film my pass your filter. Please update the TMDb entry.
