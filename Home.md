@@ -1,6 +1,5 @@
 Welcome to the Kodi-script.video.randomtrailers wiki!
 
-Mission: To resurrect the orphaned and non-functioning Kodi random trailers screensaver and script.
 
 ## Status:
 Complete rewrite. A lot more function, but bigger. Beta. Fully functional, tested with Kodi 19 using Python 3.8 & 3.9.
