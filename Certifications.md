@@ -10,10 +10,10 @@ This is a long way of saying that each film can have multiple certifications:
 
 TMDb only supports the current certification designations, while IMDB more or less supports older designations as well. TMDb is aware of the problem and will hopefully add more support later, but for now, almost all old movies have an "unknown" certification on TMDb because it can't be represented in their system.
 
-##Defining Certifications for a Country
+### Defining Certifications for a Country
 Random Trailers defines certifications in xml files located in resources/certifications. Each file is <country_code>.xml. Definitions for "us" and "gb" exist and serve as examples for defining more. 
 
-## Notes
+### Notes
 Internally, Random Trailers translates all certifications to "appropriate age". This allows filtering across different certification systems (countries). This is imperfect, but reasonable.
 
 There are mistakes in the databases, such as TMDb. This means that an age-inappropriate film my pass your filter. Please update the TMDb entry.
