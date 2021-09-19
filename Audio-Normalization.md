@@ -1,0 +1,2 @@
+The audio quality of home-made Youtube trailers can be awful. Volume is a particular problem. For this reason, the ability to Normalize the Audio of trailers was added. This is implemented in ffmpeg_normalize, which uses ffmpeg to do the work. The values and algorithm sent to ffmpeg are hard-coded and not enough time was spent in tweaking these values. Ideally, user settings would allow the the user to decide, perhaps with a hook to allow user to supply script that could tweak based on trailer source, etc..
+
