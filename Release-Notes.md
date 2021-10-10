@@ -1,15 +1,12 @@
 RELEASE NOTES
 
  For the latest information see:
-  https://github.com/fbacher/Kodi-script.video.randomtrailers/wiki/Release-Notes
+  https://github.com/fbacher/script.video.randomtrailers/wiki/Release-Notes
 
 Installation: 
 
-You will first need to install a dependent plugin which is not yet published. The zip is available at:
-https://github.com/fbacher/script.module.kodi65/releases/tag/1.2.1%2Bmatrix.4
-
 The install zip can be found at:
-https://github.com/fbacher/Kodi-script.video.randomtrailers/releases/tag/2.0.6-beta1
+https://github.com/fbacher/script.video.randomtrailers/archive/refs/tags/2.0.7.beta.3.zip
 
 WINDOWS INSTALLATION
 If you use one or both "Normalize Volume *" settings, then you will
@@ -21,7 +18,7 @@ REPORTING BUGS
 See https://kodi.wiki/view/HOW-TO:Submit_a_bug_report
 
 Enable kodi debugging. You can either do this through kodi settings (see Kodi web
-pages for this). Or create <kodi_isntall_dir>/userdata/advancedsettings.xml with
+pages for this). Or create <kodi_install_dir>/userdata/advancedsettings.xml with
 the following:
 
 <advancedsettings>
@@ -42,6 +39,18 @@ Paste the entire kodi.log,
  Report the problem and the id returned by paste.kodi.tv on the Kodi forum for
  randomtrailers:
  https://forum.kodi.tv/showthread.php?tid=346536&highlight=randomtrailers
+
+10/09/2021 2.0.7-Beta3 
+Fix several major issues found in Beta2. Did additional testing,
+same focus as Beta2
+
+10/04/2021 2.0.7-Beta2 
+Focus on Stability, bug fixes, live refresh when settings change,
+cache cleanup.
+
+Reworked UI to be much more MVC. Was not very disciplined on MVC, causing thread blocking,
+confusion of responsibility and fragile code. Main symptom is that when UI events came in
+randomly, the UI would get confused, lock-up, etc.
 
 07/01/2021 2.0.6-Beta1
 Focus on performance, startup time, memory use and caching issues.
