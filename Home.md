@@ -1,7 +1,9 @@
-Welcome to the Kodi-script.video.randomtrailers wiki!
+Welcome to the script.video.randomtrailers wiki!
 
 
 ## Status:
+Currently 2.0.7.beta.3
+
 Complete rewrite. A lot more function, but bigger. Beta. Fully functional, tested with Kodi 19 using Python 3.8 & 3.9.
 
 ## Major accomplishments:
