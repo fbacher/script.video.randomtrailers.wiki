@@ -1,4 +1,4 @@
-[Default settings](https://github.com/fbacher/Kodi-script.video.randomtrailers/wiki/Defaults)
+[Default Settings](https://github.com/fbacher/Kodi-script.video.randomtrailers/wiki/Defaults)
 
 [To configure as a screensaver](https://github.com/fbacher/Kodi-script.video.randomtrailers/wiki/Installation)
 
