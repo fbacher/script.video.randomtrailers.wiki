@@ -1,6 +1,6 @@
 Highlights of default settings
 
-* Random Trailers is not run as a screensaver, only when the addon is explicitly launched
+* Random Trailers is not run as a screensaver. You must manually start Random Trailers
 * Only trailers for movies suitable for all ages are displayed (there is of course the risk that the rating is incorrectly recorded in TMDb, or wherever the information is from)
 * Trailers will play continuously until interrupted
 * No Genre filtering will occur
