@@ -1,17 +1,16 @@
 Welcome to the script.video.randomtrailers wiki!
 
-
-## Status:
+**Status:**
 Currently 2.0.7.beta.3
 
 Complete rewrite. A lot more function, but bigger. Beta. Fully functional, tested with Kodi 19 using Python 3.8 & 3.9.
 
-## Major accomplishments:
+**Major accomplishments:**
 * Feature complete
 * Multi-threaded to speed up discovery, improve randomness and eliminate wait to download information before each play of remote content
 
 
-## Among the features:
+**Among the features:**
 * Gets trailers from the library, TMDb, TFH and local trailers folder
 * Falls back to TMDb for missing trailers from local database
 * Falls back to TMDb for missing local and TFH movie details
@@ -34,11 +33,11 @@ Complete rewrite. A lot more function, but bigger. Beta. Fully functional, teste
 * Reports of movies without trailers, actor and  genre lists
 * Support for Text to Speech plugin (under development)
 
-## Roadmap:
-### First Release:
+# Roadmap:
+## First Release:
 * Some tests written and running (load up Japanese movies from the different supported sources and verify no issues)
 
-### Future Plans:
+## Future Plans:
 * Investigate feasibility of iTunes trailer support (mostly a licensing issue)
 * Add support for other trailer sites
 * Consider more filtering abilities to trailers:
