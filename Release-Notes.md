@@ -1,20 +1,22 @@
-RELEASE NOTES
+# RELEASE NOTES
 
  For the latest information see:
   https://github.com/fbacher/script.video.randomtrailers/wiki/Release-Notes
 
-Installation: 
+## Installation: 
 
 The install zip can be found at:
 https://github.com/fbacher/script.video.randomtrailers/archive/refs/tags/2.0.7.beta.3.zip
 
-WINDOWS INSTALLATION
+If you have a previous installation you should delete the cache. The cache is located at  <kodi_install_dir>/userdata/addon_data/script.video.randomtrailers/cache.
+
+### WINDOWS INSTALLATION
 If you use one or both "Normalize Volume *" settings, then you will
  need to download and install ffmpeg.
  In Random Trailers settings, under the "Common" tab, enter the path
  to ffmpeg in the "Path to ffmpeg command" field.
 
-REPORTING BUGS
+## REPORTING BUGS
 See https://kodi.wiki/view/HOW-TO:Submit_a_bug_report
 
 Enable kodi debugging. You can either do this through kodi settings (see Kodi web
@@ -40,11 +42,29 @@ Paste the entire kodi.log,
  randomtrailers:
  https://forum.kodi.tv/showthread.php?tid=346536&highlight=randomtrailers
 
-10/09/2021 2.0.7-Beta3 
+### 12/11/2021 2.0.7+beta.5
+Addressed several major caching issues that turned up from Beta tester with ONLY library movies and NO trailers.
+This turned up cache limitations, all related to TMDb serving trailers and data for multiple sources: TFH, Library,
+TMDb and possibly others. This requires tracking each source that references TMDb data/trailers.
+
+Next came the realization that when all trailers are remote, that discovery algorithms had to be tweaked in order
+to have a good mix of movies with trailers/data which are easy to fulfill along with movies which will take more
+effort/time to fulfill. Otherwise, the player could get stuck not playing anything for long periods of time.
+
+To reduce duplicate data/trailer downloads and disk usage, keep only one shared copy.
+
+Investigated very slow video downloading times from YouTube. It seems that YouTube throttles traffic under
+certain circumstances, which impacts youtube-dl. Youtube-dl development seems to have slowed down significantly.
+Work around is to change to use a variant of youtube-dl. Not sure if problem turns up only
+after so much traffic has occurred. Will investigate further.
+
+Reworked player starvation handling. Moved most starvation handling into the back-end. Was handling in both front and back-ends. New method is simpler and behavior more clearly defined. 
+
+### 10/09/2021 2.0.7-Beta3 
 Fix several major issues found in Beta2. Did additional testing,
 same focus as Beta2
 
-10/04/2021 2.0.7-Beta2 
+### 10/04/2021 2.0.7-Beta2 
 Focus on Stability, bug fixes, live refresh when settings change,
 cache cleanup.
 
@@ -52,7 +72,7 @@ Reworked UI to be much more MVC. Was not very disciplined on MVC, causing thread
 confusion of responsibility and fragile code. Main symptom is that when UI events came in
 randomly, the UI would get confused, lock-up, etc.
 
-07/01/2021 2.0.6-Beta1
+### 07/01/2021 2.0.6-Beta1
 Focus on performance, startup time, memory use and caching issues.
 Major refactoring of movie data. Structure was a simple dict but this was getting increasingly sloppy with duplicative code and confusing since each trailer source (library, TFH, TMDb, etc.)
 required 'tweaks'. What finally forced the change was performance and caching issues.
@@ -89,7 +109,7 @@ Front-end changes:
 Fixed problems with playing next and previous trailers using actions (keyboard or
 remote).
 
-04/17/2021 2.0.5-alpha2
+### 04/17/2021 2.0.5-alpha2
 Bug fixes. Focus on caching issues.
 
 TFH downloading greatly improved. Reduced time and need to download index. 
@@ -103,7 +123,7 @@ Resolved Youtube throttling issues.
 Communication errors are caught and not interpreted as failures in the data itself. Requests retried later.
 
 
-02/09/2021 2.0.4-alpha1
+### 02/09/2021 2.0.4-alpha1
 Major Release, complete rewrite.
 
 The default settings will play trailers from your video library, whether
@@ -116,16 +136,10 @@ configure a related setting to limit how often this is performed.
 Downloaded trailers will be cached by default in
  <kodi_dir>/userdata/addon_data/script.video.randomtrailers/cache.
 
-BUGS, LIMITATIONS
+## BUGS, LIMITATIONS
 See issues on https://github.com/fbacher/Kodi-script.video.randomtrailers
 
-TFH index discovery
-The current implementation requires that the entire TFH index be downloaded
-in a single session, which can take hours (fixed in Alpha-2). Once created it will not be
-rebuilt for about 60 days (controlled by a setting).
-Before release, this will be changed to do incremental downloads.
-
-Caching issues
+### Caching issues
 Metadata for downloaded movies as well as downloaded trailers are stored in the cache.
 The cache garbage collector works fairly well. There are several known issues:
 
@@ -150,7 +164,7 @@ without destroying cache.
 * Random Trailers can NOT be debugged with pydevd at this time. A Kodi change
   broke this and a partial fix does not completely cure. Needs investigation.
 
-YouTube issues (Resolved in Alpha2):
+### YouTube issues (Resolved in Alpha2):
 If you experience trailer downloading issues, you may need to go to your browser
 and try to play any youtube video. It might prompt you to prove that you are
 a human. This can occur when too much is downloaded too fast. This is most
@@ -158,16 +172,12 @@ likely to occur if you restart Kodi multiple times while it is initially
 building the TFH index (described above). Random Trailers has pauses between
 downloads to avoid this problem, but sometimes this is insufficient.
 
-TMDb issues (May be resolved by recent TMDb change to not limit requests):
-If you have trouble downloading TMDb information it may be do to too many
-users of this plugin downloading at the same time. This can be avoided by
-getting your own TMDb API key. See
-https://github.com/fbacher/Kodi-script.video.randomtrailers/wiki/Beta-Testing
+### TMDb issues
 
 TMDb Certification, language, etc. is not always correct. This can cause
 inappropriate content to be played, despite your settings.
 
-TFH issues:
+### TFH issues:
 TFH does not provide any movie details other than the title. The rest of the
 data comes from TMDb. Since there can be more than one movie with the same
 title, Random Trailers makes a best guess, but it can be wrong. In particular,
