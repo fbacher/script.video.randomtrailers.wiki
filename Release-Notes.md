@@ -6,7 +6,7 @@
 ## Installation: 
 
 The install zip can be found at:
-https://github.com/fbacher/script.video.randomtrailers/archive/refs/tags/2.0.7.beta.3.zip
+https://github.com/fbacher/script.video.randomtrailers/archive/refs/tags/2.0.7.beta.5.zip
 
 If you have a previous installation you should delete the cache. The cache is located at  <kodi_install_dir>/userdata/addon_data/script.video.randomtrailers/cache.
 
