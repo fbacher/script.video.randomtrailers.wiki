@@ -2,7 +2,9 @@ For the latest information see: https://github.com/fbacher/Kodi-script.video.ran
 
 ## Installation:
 
-The install zip can be found at: The install zip can be found at: https://github.com/fbacher/script.video.randomtrailers/archive/refs/tags/2.0.7.beta.3.zip
+First, remove the previous installation, including addon data (settings, cache, etc.).
+
+The install zip can be found at: The install zip can be found at: https://github.com/fbacher/script.video.randomtrailers/archive/refs/tags/2.0.7.beta.5.zip
 
 WINDOWS INSTALLATION If you use one or both "Normalize Volume *" settings, then you will need to download and install ffmpeg. In Random Trailers settings, under the "Common" tab, enter the path to ffmpeg in the "Path to ffmpeg command" field.
 
